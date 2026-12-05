@@ -1,6 +1,6 @@
 streamlit
 pandas
 numpy
-matplotlib
+altair
 joblib
 scikit-learn==1.6.1

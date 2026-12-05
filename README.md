@@ -4,7 +4,7 @@ Proyecto final de la materia **Reconocimiento de Patrones**, Maestría en Ingeni
 
 **Autor:** José Ricardo Gómez Durán · Diciembre 2026
 
-**Aplicación:** [liga de la aplicación en Streamlit]
+**Aplicación:** https://proyecto-ml-2026-prediccion-estancia-hospitalaria.streamlit.app/
 
 ---
 
@@ -54,6 +54,12 @@ Para no usar información del futuro, los modelos se entrenaron con pacientes da
 
 ```
 ├── app.py                  # Aplicación en Streamlit
+├── estilos.css             # Colores y diseño de la aplicación
+├── .streamlit/
+│   └── config.toml         # Tema de Streamlit (colores y letra)
+├── img/
+│   ├── cucei.png           # Logo de CUCEI
+│   └── udg.png             # Escudo de la Universidad de Guadalajara
 ├── requirements.txt        # Librerías que necesita la aplicación
 ├── modelos_app.joblib      # Modelos entrenados (se genera con el notebook de la Entrega V)
 ├── notebooks/
@@ -75,6 +81,8 @@ Para no usar información del futuro, los modelos se entrenaron con pacientes da
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+En Streamlit Community Cloud se publicó con **Python 3.12**. Con versiones más nuevas, `scikit-learn==1.6.1` no viene compilado y la instalación tarda mucho.
 
 La primera vez que se abre la pestaña de ocupación tarda unos segundos, porque descarga el dataset y calcula el censo diario.
 
