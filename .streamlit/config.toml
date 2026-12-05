@@ -1,0 +1,12 @@
+# Tema de la aplicación (colores de la presentación, letra Geist)
+[theme]
+base = "light"
+primaryColor = "#13806F"
+backgroundColor = "#FEFEFD"
+secondaryBackgroundColor = "#F2F2F1"
+textColor = "#1E1E1E"
+borderColor = "#D3D5D2"
+showWidgetBorder = true
+baseRadius = "9px"
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
+codeFont = "Geist Mono:https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap"
